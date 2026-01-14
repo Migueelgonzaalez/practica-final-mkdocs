@@ -77,6 +77,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#manual-de-uso-basico" class="md-skip">
+          Saltar a contenido
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -421,6 +426,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uso Básico
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -438,6 +463,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#comandos-esenciales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comandos Esenciales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-de-trabajo-recomendado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo de Trabajo Recomendado
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -514,6 +580,38 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#comandos-esenciales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comandos Esenciales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flujo-de-trabajo-recomendado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo de Trabajo Recomendado
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -533,9 +631,42 @@
   
 
 
-  <h1>Uso Básico</h1>
-
-
+<h1 id="manual-de-uso-basico">Manual de Uso Básico</h1>
+<p>Una vez instalado, aquí tienes los comandos principales que usarás día a día.</p>
+<h2 id="comandos-esenciales">Comandos Esenciales</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Comando</th>
+<th style="text-align: left;">Descripción</th>
+<th style="text-align: left;">¿Cuándo usarlo?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>mkdocs new .</code></td>
+<td style="text-align: left;">Crea un sitio nuevo</td>
+<td style="text-align: left;">Solo al principio</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mkdocs serve</code></td>
+<td style="text-align: left;">Arranca el servidor local</td>
+<td style="text-align: left;">Mientras editas contenido</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mkdocs gh-deploy</code></td>
+<td style="text-align: left;">Publica en GitHub</td>
+<td style="text-align: left;">Cuando terminas el trabajo</td>
+</tr>
+</tbody>
+</table>
+<h2 id="flujo-de-trabajo-recomendado">Flujo de Trabajo Recomendado</h2>
+<ol>
+<li>Escribe tu contenido en Markdown.</li>
+<li>Guarda los archivos.</li>
+<li>Verifica en el navegador local (<code>localhost:8000</code>).</li>
+<li><strong>Sube los cambios</strong> a GitHub.</li>
+</ol>
 
 
 

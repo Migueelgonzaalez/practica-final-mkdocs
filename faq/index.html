@@ -77,6 +77,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#preguntas-frecuentes-faq" class="md-skip">
+          Saltar a contenido
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -448,6 +453,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -514,6 +521,8 @@
   
   
   
+    
+  
   
 </nav>
                   </div>
@@ -533,9 +542,20 @@
   
 
 
-  <h1>Preguntas Frecuentes</h1>
-
-
+<h1 id="preguntas-frecuentes-faq">Preguntas Frecuentes (FAQ)</h1>
+<details class="question">
+<summary>¿Qué hago si me da error de scripts en PowerShell?</summary>
+<p>Debes ejecutar el comando de permisos de administrador:
+<code>Set-ExecutionPolicy Unrestricted -Scope Process</code></p>
+</details>
+<details class="question">
+<summary>¿Cómo cambio el color de la web?</summary>
+<p>Edita el archivo <code>mkdocs.yml</code> y cambia la paleta de <code>indigo</code> a otro color como <code>teal</code> o <code>red</code>.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Importante</p>
+<p>Recuerda siempre hacer <code>git push</code> antes de desplegar para no perder tu trabajo.</p>
+</div>
 
 
 

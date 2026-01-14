@@ -23,7 +23,7 @@
     
     
       
-        <title>Instalación - Documentación Técnica VS Code</title>
+        <title>Guía de Instalación - Documentación Técnica VS Code</title>
       
     
     
@@ -73,6 +73,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#guia-de-instalacion" class="md-skip">
+          Saltar a contenido
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -103,7 +108,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Instalación
+              Guía de Instalación
             
           </span>
         </div>
@@ -500,6 +505,38 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-previos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos Previos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pasos-de-instalacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pasos de Instalación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -519,9 +556,30 @@
   
 
 
-  <h1>Instalación</h1>
-
-
+<h1 id="guia-de-instalacion">Guía de Instalación</h1>
+<p>Para empezar a trabajar con nuestro entorno, necesitas instalar las herramientas básicas.</p>
+<h2 id="requisitos-previos">Requisitos Previos</h2>
+<ul>
+<li><strong>Python:</strong> Versión 3.8 o superior.</li>
+<li><strong>Git:</strong> Para el control de versiones.</li>
+</ul>
+<h2 id="pasos-de-instalacion">Pasos de Instalación</h2>
+<ol>
+<li>
+<p>Abre tu terminal y ejecuta el siguiente comando para instalar MkDocs:
+    <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>mkdocs<span class="w"> </span>mkdocs-material
+</code></pre></div></p>
+</li>
+<li>
+<p>Verifica que la instalación ha sido correcta:
+    <div class="highlight"><pre><span></span><code>mkdocs<span class="w"> </span>--version
+</code></pre></div></p>
+</li>
+</ol>
+<div class="admonition success">
+<p class="admonition-title">Instalación Exitosa</p>
+<p>Si ves el número de versión, ya estás listo para crear tu sitio.</p>
+</div>
 
 
 
