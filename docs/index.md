@@ -1,17 +1,21 @@
-# Welcome to MkDocs
+# Bienvenido a la Documentación de VS Code
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Esta es la página principal del proyecto. Aquí encontrarás todo lo necesario para instalar, configurar y dominar Visual Studio Code.
 
-## Commands
+## ¿Qué es este proyecto?
+Esta web sirve como **manual técnico de referencia**. Ha sido creada utilizando **MkDocs** y el tema **Material** para simular un entorno de documentación real, siguiendo la filosofía *Docs as Code*.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Estructura de la Guía
 
-## Project layout
+Aquí tienes un acceso directo a las secciones principales:
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+* **[Instalación](instalacion.md):** Requisitos y pasos para preparar tu entorno desde cero.
+* **[Uso Básico](uso.md):** Tablas de comandos y atajos de teclado esenciales.
+* **[FAQ](faq.md):** Solución a problemas frecuentes (con respuestas desplegables).
+* **[Conclusiones](conclusiones.md):** Reflexión final y bibliografía.
+
+!!! tip "Consejo Pro"
+    Usa el **buscador** de la parte superior derecha (o la tecla `s`) para encontrar cualquier comando rápidamente.
+
+---
+*Documentación creada por migongar para Servicios de red e internet.
