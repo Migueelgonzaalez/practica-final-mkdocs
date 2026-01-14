@@ -2,6 +2,11 @@
 
 Esta es la página principal del proyecto. Aquí encontrarás todo lo necesario para instalar, configurar y dominar Visual Studio Code.
 
+# Bienvenido a la Documentación de VS Code
+
+![VS Code Web](img/vscode-web.png)
+
+Esta es la página principal del proyecto...
 ## ¿Qué es este proyecto?
 Esta web sirve como **manual técnico de referencia**. Ha sido creada utilizando **MkDocs** y el tema **Material** para simular un entorno de documentación real, siguiendo la filosofía *Docs as Code*.
 
