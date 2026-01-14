@@ -1,10 +1,11 @@
 site_name: Documentación Técnica VS Code
-site_author: Miguel González García
-site_url: https://tusuario.github.io/practica-final/
-repo_url: https://github.com/tusuario/practica-final
+site_author: Miguel González
+# ESTA es la dirección de la WEB (la que arregla el diseño):
+site_url: https://Migueelgonzaalez.github.io/practica-final-mkdocs/
+# ESTA es la dirección del CÓDIGO:
+repo_url: https://github.com/Migueelgonzaalez/practica-final-mkdocs
 repo_name: GitHub
 
-#el mínimo de 5 páginas que hace falta
 nav:
   - Inicio: index.md
   - Instalación: instalacion.md
@@ -16,14 +17,12 @@ theme:
   name: material
   language: es
   palette:
-    #modo claro
     - scheme: default
       primary: indigo
       accent: purple
       toggle:
         icon: material/brightness-7
         name: Cambiar a modo oscuro
-    #modo oscuro
     - scheme: slate
       primary: indigo
       accent: lime
@@ -34,7 +33,6 @@ theme:
     - navigation.tabs
     - content.code.copy
 
-#extensiones para tener los puntos extras
 markdown_extensions:
   - admonition
   - pymdownx.details
