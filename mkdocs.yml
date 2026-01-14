@@ -1,0 +1,42 @@
+site_name: Documentación Técnica VS Code
+site_author: Miguel González García
+site_url: https://tusuario.github.io/practica-final/
+repo_url: https://github.com/tusuario/practica-final
+repo_name: GitHub
+
+#el mínimo de 5 páginas que hace falta
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Uso Básico: uso.md
+  - Preguntas Frecuentes: faq.md
+  - Conclusiones: conclusiones.md
+
+theme:
+  name: material
+  language: es
+  palette:
+    #modo claro
+    - scheme: default
+      primary: indigo
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    #modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: lime
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - content.code.copy
+
+#extensiones para tener los puntos extras
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
